@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Harsimran Singh 👋
 
-<!--
-**OpHarsimran/OpHarsimran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 MERN Stack Developer based in Canada  
+💡 I build full-stack web apps, dashboards and AI-powered tools  
+🛠️ MongoDB · Express · React · Node.js · OpenAI API  
+📫 Reach me at: sharsimran2004@gmail.com  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 🏠 [Wanderlust](https://wanderlust-idj7.onrender.com) — Airbnb-style property listing platform
+- 📈 [Stocket](https://fullstackstockfrontend.onrender.com/) — Real-time stock trading dashboard  
+- 🌍 [The Planets](https://spotifyharsimran.netlify.app/) — Interactive 3D website
+- 🌤️ [WeatherWise](https://weather-app-harsimran.netlify.app/) — Live weather app
